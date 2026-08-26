@@ -1,5 +1,15 @@
-# 💫 About Me:
-🔭 I’m currently working on Python projects and strengthening my problem-solving skills<br>👯 I’m looking to collaborate on Python, AI, and beginner-friendly open-source projects<br>🤝 I’m looking for help with advanced DSA concepts and AI Engineering roadmaps<br>🌱 I’m currently learning Data Structures & Algorithms, Machine Learning, and AI Engineering<br>💬 Ask me about Python, DSA, and AI tools<br>⚡ Fun fact: I enjoy turning ideas into code and exploring how AI systems work behind the scenes
+# 👋 About Me:
+
+🎓 I’m a B.Tech student passionate about **Software Development, AI & Technology**.
+
+💻 Currently, I’m learning **Python Full-Stack Development** and building projects to strengthen my practical skills. I’m working with **HTML, CSS, JavaScript, React, and Tailwind CSS**, while exploring **Python, FastAPI, and databases** for backend development.
+
+🚀 I enjoy learning by **building real-world projects**, experimenting with new technologies, and turning ideas into useful applications.
+
+🤖 My goal is to become a **Full-Stack Python Developer** and eventually grow into an **AI/ML Engineer**.
+
+🌱 I believe in learning continuously, solving problems, and improving my skills through hands-on experience.
+
 
 
 ## 🌐 Socials:
